@@ -1,0 +1,79 @@
+/* Main App styles specific to the component */
+.App {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: radial-gradient(circle at top center, #1a1a1a 0%, #000 100%);
+}
+
+.header-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(90deg, #fff, #aaa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.status-text {
+    margin-top: -0.5em;
+    margin-bottom: 2em;
+    opacity: 0.7;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.error-box {
+    color: #ff7b72;
+    background: rgba(248, 81, 73, 0.1);
+    border: 1px solid rgba(248, 81, 73, 0.4);
+    padding: 1em;
+    border-radius: 8px;
+    margin-bottom: 1em;
+    font-size: 0.9rem;
+}
+
+.footer-text {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    opacity: 0.5;
+    text-align: center;
+}
+
+/* Virtual List styling overrides */
+.virtual-list-container {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    background-color: #0d1117;
+    /* GitHub Dark mode bg inspiration */
+    color: #c9d1d9;
+    font-family: 'Fira Code', 'Courier New', monospace;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    /* Hide scrollbars if custom are used inside */
+}
+
+.virtual-list-item {
+    transition: background-color 0.15s ease;
+    cursor: default;
+}
+
+.virtual-list-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    /* Subtle hover effect */
+}
+
+/* Status indicator dot example */
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+    background-color: #2ea043;
+    /* Green by default */
+}
